@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local data files
+data/
+*.parquet
+*.csv
+
+# Logs
+*.log
+
+# Binaries and temporary folders
+bin/
+tmp/
+hadoop/
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
